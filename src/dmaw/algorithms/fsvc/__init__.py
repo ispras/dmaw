@@ -1,0 +1,1 @@
+"""FSVC watermarking algorithm."""
